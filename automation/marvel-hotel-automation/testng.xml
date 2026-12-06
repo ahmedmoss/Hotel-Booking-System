@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Marvel Hotel Full Automation Suite" verbose="1">
+    <test name="All Functional &amp; API Tests">
+        <classes>
+            <class name="TESTS.AuthAndPermTest"/>
+            <class name="TESTS.ApiTest"/>
+            <class name="TESTS.RoomsCatalogueTest"/>
+            <class name="TESTS.RoomTypeFilterTest"/>
+            <class name="TESTS.AddRoomTest"/>
+            <class name="TESTS.RoomFormTest"/>
+            <class name="TESTS.DisabledRoomTest"/>
+            <class name="TESTS.RoomApiTest"/>
+            <class name="TESTS.BookingTestClean"/>
+            <class name="TESTS.MarvelHotelUiTest"/>
+
+        </classes>
+    </test>
+</suite>
