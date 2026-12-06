@@ -38,4 +38,4 @@ mvn test -DsuiteXmlFile=testng.xml
 
 ## Team
 
-Seif Mohamed, Yahia, Mosaad, Philopater, Youssef
+Seif Mohamed, Yahia Mohamed, Ahmed Mosaad, Filopatir Emeel, Youssef Maged
